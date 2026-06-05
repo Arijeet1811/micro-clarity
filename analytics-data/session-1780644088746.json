@@ -1,0 +1,29 @@
+{
+  "clicks": [
+    {
+      "x": 447,
+      "y": 280,
+      "element": "sendDataBtn"
+    },
+    {
+      "x": 502,
+      "y": 133,
+      "element": "buyNowBtn"
+    },
+    {
+      "x": 515,
+      "y": 250,
+      "element": "likeBtn"
+    },
+    {
+      "x": 509,
+      "y": 330,
+      "element": "shareBtn"
+    },
+    {
+      "x": 466,
+      "y": 220,
+      "element": "likeBtn"
+    }
+  ]
+}
